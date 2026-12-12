@@ -1,0 +1,509 @@
+
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main page design */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background-color: #1e293b;
+    padding: 40px;
+    width: 500px;
+    border-radius: 15px;
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #38bdf8;
+}
+
+/* Description */
+p {
+    font-size: 15px;
+    color: #cbd5e1;
+}
+
+/* Professional task card layout */
+#taskList li {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #334155;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #475569;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+#taskList li:hover {
+    border-color: #38bdf8;
+    transform: translateY(-2px);
+}
+
+/* Task checkbox */
+#taskList input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    flex: none;
+}
+
+/* Task name */
+#taskList li > span:first-of-type {
+    flex: 1;
+    min-width: 100px;
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Priority badge */
+.priority-label {
+    flex: none;
+}
+
+/* Creation date */
+#taskList .task-date {
+    width: 100%;
+    margin-left: 29px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+/* Task buttons */
+#taskList button {
+    flex: none;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: white;
+    cursor: pointer;
+}
+
+#taskList button:first-of-type {
+    background-color: #f59e0b;
+}
+
+#taskList button:last-of-type {
+    background-color: #ef4444;
+}
+
+#taskList button:hover {
+    opacity: 0.8;
+}
+
+/* Responsive task cards */
+@media (max-width: 550px) {
+    #taskList li {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    #taskList button {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+}
+
+
+/* Checkbox */
+#taskList input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    flex: none;
+    cursor: pointer;
+}
+
+/* Task text */
+#taskList span {
+    color: white;
+    font-size: 14px;
+}
+
+/* Edit button */
+#taskList button:first-of-type {
+    background-color: #f59e0b;
+    padding: 8px 12px;
+}
+
+/* Delete button */
+#taskList button:last-of-type {
+    background-color: #ef4444;
+    padding: 8px 12px;
+}
+
+/* Button hover */
+#taskList button:hover {
+    opacity: 0.8;
+}
+
+/* Statistics section */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+/* Statistics cards */
+.stat-card {
+    background-color: #334155;
+    padding: 15px 8px;
+    border-radius: 10px;
+    text-align: center;
+}
+/* Progress layout */
+.progress-section {
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* Search layout */
+.search-section {
+    width: 100%;
+    margin: 15px 0;
+}
+
+#searchInput {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 600px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .input-section {
+        flex-wrap: wrap;
+    }
+
+    .filters {
+        gap: 6px;
+    }
+}
+
+.stat-card h2 {
+    font-size: 25px;
+    color: #38bdf8;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+/* Responsive design */
+@media (max-width: 550px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .stats {
+        gap: 6px;
+    }
+}
+/* Filter section */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 15px;
+}
+
+/* Filter buttons */
+.filter-btn {
+    flex: 1;
+    background-color: #334155;
+    color: #cbd5e1;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* Active filter */
+.filter-btn.active {
+    background-color: #0ea5e9;
+    color: white;
+}
+
+/* Filter section */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 15px;
+}
+
+/* Filter buttons */
+.filter-btn {
+    flex: 1;
+    background-color: #334155;
+    color: #cbd5e1;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* Active filter */
+.filter-btn.active {
+    background-color: #0ea5e9;
+    color: white;
+}
+/* Clear all section */
+.clear-section {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#clearAllBtn {
+    background-color: #dc2626;
+    width: 100%;
+}
+
+#clearAllBtn:hover {
+    background-color: #b91c1c;
+}
+/* Date and Time */
+.date-time {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.date-time p {
+    color: #38bdf8;
+    font-size: 14px;
+    margin: 5px;
+}
+
+/* Priority selection */
+#taskPriority {
+    padding: 10px;
+    background-color: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Priority labels */
+.priority-label {
+    font-size: 11px;
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.priority-label.high {
+    background-color: #7f1d1d;
+    color: #fca5a5;
+}
+
+.priority-label.medium {
+    background-color: #78350f;
+    color: #fcd34d;
+}
+
+.priority-label.low {
+    background-color: #14532d;
+    color: #86efac;
+}
+
+/* Search section */
+.search-section {
+    margin: 15px 0;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #38bdf8;
+}
+
+#searchInput::placeholder {
+    color: #94a3b8;
+}
+
+/* Progress Section */
+.progress-section {
+    margin: 20px 0;
+    text-align: left;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: #cbd5e1;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background-color: #38bdf8;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+/* Empty state message */
+.empty-message {
+    color: #94a3b8;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 14px;
+    background-color: #334155;
+    border-radius: 10px;
+}
+/* Task creation date */
+.task-date {
+    display: block;
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 5px;
+}
+/* Task input section */
+#taskInput {
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+#taskInput:focus {
+    border-color: #38bdf8;
+}
+
+/* Priority dropdown */
+#prioritySelect {
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background-color: #1e293b;
+    color: white;
+}
+
+/* Add Task button */
+#addTaskBtn {
+    padding: 12px 16px;
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#addTaskBtn:hover {
+    background-color: #0284c7;
+}
+/* Align task input elements */
+.input-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 120px;
+}
+
+#taskPriority {
+    flex: none;
+}
+
+#addTaskBtn {
+    flex: none;
+    white-space: nowrap;
+}
+/* Completed task animation */
+.completed-task {
+    animation: taskComplete 0.4s ease;
+    border-color: #22c55e !important;
+}
+
+@keyframes taskComplete {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+/* Search bar with clear button */
+.search-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#searchInput {
+    flex: 1;
+    min-width: 0;
+}
+
+#clearSearchBtn {
+    background-color: #475569;
+    color: white;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#clearSearchBtn:hover {
+    background-color: #64748b;
+}
